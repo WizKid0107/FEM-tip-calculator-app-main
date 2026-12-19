@@ -23,6 +23,10 @@ body {
   min-height: 100vh;
   font-family: "Space Mono", monospace;
   font-weight: 700;
+  background-color: var(--Grey-200);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 :root {
@@ -35,6 +39,14 @@ body {
     --White: hsl(0, 100%, 100%);
 }
 
+.bill-container{
+  background-color: white;
+  padding: 32px;
+  width: 920px;
+  height: 481px;
+border-radius: 25px;
+}
+
 input {
     font-size: 24px;
   }
@@ -42,6 +54,6 @@ input {
   .bill-input{
     background-image: url(images/icon-dollar.svg);
     background-repeat: no-repeat;
-    background-position: ;
+    background-position: left;
     /* padding-left (or padding-right): Pushes the typed text away so it doesn't overlap the image. */
   }
