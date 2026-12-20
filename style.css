@@ -32,14 +32,42 @@ body {
 :root {
     --Green-400: hsl(172, 67%, 45%);
     --Green-900: hsl(183, 100%, 15%);
+    --Grey-550: hsl(180, 18%, 40%);
     --Grey-500: hsl(186, 14%, 43%);
     --Grey-400: hsl(184, 14%, 56%);
     --Grey-200: hsl(185, 41%, 84%);
     --Grey-50: hsl(189, 47%, 97%);
     --White: hsl(0, 100%, 100%);
+    --Orange-400: hsl(13, 70%, 60%);
 }
 
 .bill-container{
+  display: flex;
+  justify-content: center;
+}
+
+.main-container {
+  display: flex;
+  
+  align-items: center;
+gap: 48px;
+}
+
+.bill-section {
+  display: flex;
+ flex-direction: column;
+gap: 40px;
+width: 379px;
+height: 384px;
+}
+
+h1 {
+  font-size: 1rem;
+  color: var(--Grey-500);
+  margin-bottom: 0.5rem;
+}
+
+.bill-container {
   background-color: white;
   padding: 32px;
   width: 920px;
@@ -47,13 +75,137 @@ body {
 border-radius: 25px;
 }
 
+h2 {
+color: var(--Grey-500);
+font-size: 1rem;
+margin-bottom: 0.5rem;
+}
+
 input {
     font-size: 24px;
   }
 
-  .bill-input{
+  input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield
+}
+
+  .bill-input {
     background-image: url(images/icon-dollar.svg);
     background-repeat: no-repeat;
     background-position: left;
-    /* padding-left (or padding-right): Pushes the typed text away so it doesn't overlap the image. */
+    border: none;
+    text-align: right;
+    cursor: pointer;
+    background-position: 10px;
+    width: 379px;
+    height: 48px;
   }
+  
+  .tip-percentage {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  button {
+    width: 116px;
+    height: 48px;
+    background-color: var(--Green-900);
+    color: var(--White);
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .custom-tip-input {
+    width: 116px;
+    height: 48px;
+    text-align: center;
+    border: none;
+    color: var(--Grey-550);
+  }
+
+h3 {
+  color: var(--Grey-500);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+  .results-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--Green-900);
+    padding: 24px 32px;
+    border-radius: 15px;
+   width: 413px;
+   height: 417px;
+  }
+
+  .results-container {
+    display: flex;
+    flex-direction: column;
+    gap: 128px;
+  }
+
+  .reset-button {
+    background-color: var(--Green-400);
+    color: var(--Green-900);
+    width: 333px;
+    height: 48px;
+  border-radius: 8px;
+  border: none;
+  }
+
+  .people-input {
+    background-image: url(images/icon-person.svg);
+    background-repeat: no-repeat;
+    background-position: left;
+    border: none;
+    text-align: right;
+    cursor: pointer;
+    background-position: 10px;
+    width: 379px;
+    height: 48px;
+  }
+
+  input:hover {
+    border: var(--Green-400);
+  }
+
+  .tip-total-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .tip-amount-container {
+    width: 333px;
+    height: 71px;
+  }
+
+.total-amount-container {
+  width: 333px;
+    height: 71px;
+}
+
+  p {
+    color: var(--White);
+    font-size: 1rem;
+  }
+
+  span {
+    font-size: 13px;
+    color: var(--Grey-400);
+  }
+
+  /* have to figure out how can the place holder dissapper when a number is entered in the imput field and to add place holders to the other two inputfields.
+  probably will have to add elements for tip amount and total for the right side container*/

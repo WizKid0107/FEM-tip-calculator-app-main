@@ -17,25 +17,57 @@
 <body>
 <div class="bill-container">
   <div class="main-container">
+
+    <section class="bill-section">
+
+      <div class="bill-input-container">
   <h1>Bill</h1>
-<input type="text" class="bill-input">
-  Select Tip %
-  5%
-  10%
-  15%
-  25%
-  50%
-  Custom
+<input type="text" class="bill-input" >
+</div>
 
-  Number of People
+<section class="tip-section">
+  <h2>Select Tip %</h2>
+  <div class="tip-percentage">
+    <button>5%</button>
+    <button>10%</button>
+    <button>15%</button>
+    <button>25%</button>
+    <button>50%</button>
+   <input type="text" class="custom-tip-input" placeholder="Custom">
+  </div>
+</section>
 
-  Tip Amount
-  / person
+<section class="people-section">
+  <h3>Number of People</h3>
+  <input type="number" class="people-input">
+</section>
+</section>
 
-  Total
-  / person
 
-  Reset
+  <section class="results-section">
+    <div class="results-container">
+
+      <div class="tip-total-container">
+        <div class="tip-amount-container">
+          <p>
+            Tip Amount<br>
+            <span>/ person</span>
+          </p>
+        </div>
+          <div class="total-amount-container">
+            <p>
+              Total<br>
+              <span>/ person</span>
+            </p>
+          </div>
+      </div>
+      
+        <button class="reset-button">Reset</button>
+      
+    </div>
+  </section>
+
+
 </div>
 </div>
   <footer></footer>

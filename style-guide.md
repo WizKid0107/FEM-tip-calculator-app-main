@@ -23,6 +23,7 @@ The designs were created to the following widths:
 - Grey 200: hsl(185, 41%, 84%)
 - Grey 50: hsl(189, 47%, 97%)
 - White: hsl(0, 100%, 100%)
+- Orange 400: hsl(13, 70%, 60%)
 
 ## Typography
 
