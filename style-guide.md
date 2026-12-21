@@ -18,6 +18,9 @@ The designs were created to the following widths:
 ### Neutral
 
 - Green 900: hsl(183, 100%, 15%)
+- Green 800: hsl(183, 85%, 21%)
+- Green 750: hsl(183, 79%, 24%)
+- Green 200: hsl(173, 61%, 77%)
 - Grey 500: hsl(186, 14%, 43%)
 - Grey 400: hsl(184, 14%, 56%)
 - Grey 200: hsl(185, 41%, 84%)
