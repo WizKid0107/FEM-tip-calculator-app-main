@@ -32,8 +32,8 @@ body {
 }
 
 :root {
-  --Green-400: hsl(172, 67%, 45%);
   --Green-200: hsl(173, 61%, 77%);
+  --Green-400: hsl(172, 67%, 45%);
   --Green-750: hsl(183, 79%, 24%);
   --Green-800: hsl(183, 85%, 21%);
   --Green-900: hsl(183, 100%, 15%);
@@ -87,12 +87,24 @@ input {
   font-size: 24px;
   background-repeat: no-repeat;
   background-position: left;
+  background-color: var(--Grey-50);
+  border-radius: 5px;
   border: none;
   text-align: right;
   cursor: pointer;
   background-position: 16px;
   width: 379px;
   height: 48px;
+}
+
+input::placeholder {
+  color: var(--Green-900);
+  opacity: 35%;
+}
+
+.custom-tip-input::placeholder {
+  color: var(--Grey-550);
+  opacity: 100%;
 }
 
 input::-webkit-outer-spin-button,
@@ -109,11 +121,13 @@ input[type="number"] {
 .bill-input {
   background-image: url(images/icon-dollar.svg);
   padding-inline: 16px;
+  color: var(--Green-900);
 }
 
 .people-input {
   background-image: url(images/icon-person.svg);
   padding-inline: 16px;
+  color: var(--Green-900);
 }
 
 .tip-percentage {
@@ -195,9 +209,11 @@ button:not(:disabled):hover {
   border-color: var(--Green-200);
 }
 
-input:hover {
-  border: var(--Green-400) 2px solid;
+input:hover,
+input:focus {
+  border: 2px solid var(--Green-400);
   border-radius: 5px;
+  outline: none;
 }
 
 .tip-total-container {
@@ -241,5 +257,22 @@ button:hover {
   border: none;
 }
 
-/* have to figure out how can the place holder dissapper when a number is entered in the imput field and to add place holders to the other two inputfields.
-  probably will have to add elements for tip amount and total for the right side container*/
+@media screen and (max-width: 768px) {
+  .main-container {
+    width: 100%;
+    background-color: red;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .main-container {
+    background-color: blue;
+  }
+
+  .tip-percentage {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
