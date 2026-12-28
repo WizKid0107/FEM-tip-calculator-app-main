@@ -56,7 +56,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 40px;
-  width: 379px;
+  width: 100%;
+  max-width: 379px;
   height: 384px;
 }
 
@@ -69,8 +70,8 @@ h1 {
 .bill-container {
   background-color: white;
   padding: 32px;
-  width: 920px;
-  height: 481px;
+  width: 100%;
+  max-width: 920px;
   border-radius: 25px;
   display: flex;
   justify-content: center;
@@ -93,7 +94,8 @@ input {
   text-align: right;
   cursor: pointer;
   background-position: 16px;
-  width: 379px;
+  width: 100%;
+  max-width: 379px;
   height: 48px;
 }
 
@@ -138,7 +140,9 @@ input[type="number"] {
 }
 
 button {
-  width: 116px;
+  width: 100%;
+  /* thinking about changing width to max-width */
+  /* width: 116px; */
   height: 48px;
   background-color: var(--Green-900);
   color: var(--White);
@@ -149,7 +153,8 @@ button {
 }
 
 .custom-tip-input {
-  width: 116px;
+  width: 100%;
+  max-width: 116px;
   height: 48px;
   text-align: center;
   border: none;
@@ -178,7 +183,8 @@ h3 {
   background-color: var(--Green-900);
   padding: 24px 32px;
   border-radius: 15px;
-  width: 413px;
+  width: 100%;
+  max-width: 413px;
   height: 417px;
 }
 
@@ -191,7 +197,8 @@ h3 {
 .reset-button {
   background-color: var(--Green-400);
   color: var(--Green-900);
-  width: 333px;
+  width: 100%;
+  max-width: 333px;
   height: 48px;
   border-radius: 8px;
   border: none;
@@ -261,6 +268,29 @@ button:hover {
   .main-container {
     width: 100%;
     background-color: red;
+    flex-direction: column;
+    padding: 48px 80px;
+    gap: 8px;
+  }
+
+  .bill-section {
+    display: flex;
+    gap: 24px;
+    /* width: 379px; */
+    height: 352px;
+  }
+
+  .results-section {
+    padding: 24px 32px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 457px;
+    height: 300px;
+    gap: 8px;
+  }
+
+  .results-container {
+    gap: 16px;
   }
 }
 
