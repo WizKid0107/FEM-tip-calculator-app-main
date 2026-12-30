@@ -264,19 +264,28 @@ button:hover {
   border: none;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 984px) {
+  body {
+    justify-content: flex-start;
+    padding-top: 50px;
+    gap: 41px;
+  }
+
   .main-container {
     width: 100%;
-    background-color: red;
     flex-direction: column;
-    padding: 48px 80px;
-    gap: 8px;
+    gap: 40px;
+  }
+
+  .bill-container {
+    max-width: 608px;
+    padding: 54px 75.5px;
   }
 
   .bill-section {
     display: flex;
     gap: 24px;
-    /* width: 379px; */
+    max-width: none;
     height: 352px;
   }
 
@@ -291,6 +300,25 @@ button:hover {
 
   .results-container {
     gap: 16px;
+    width: 100%;
+  }
+
+  input,
+  .custom-tip-input {
+    max-width: none;
+  }
+
+  .tip-percentage {
+    gap: 16px;
+  }
+
+  .tip-amount-container,
+  .total-amount-container {
+    width: 100%;
+  }
+
+  .reset-button {
+    max-width: none;
   }
 }
 
