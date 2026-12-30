@@ -26,16 +26,21 @@
   <body>
     <img src="images/logo.svg" alt="Splitter logo" />
 
-    <div class="bill-container">
+    <main class="bill-container">
       <div class="main-container">
         <section class="bill-section">
           <div class="bill-input-container">
-            <h1>Bill</h1>
-            <input type="number" class="bill-input" placeholder="0" />
+            <label for="bill-input">Bill</label>
+            <input
+              type="number"
+              class="bill-input"
+              id="bill-input"
+              placeholder="0"
+            />
           </div>
 
-          <section class="tip-section">
-            <h2>Select Tip %</h2>
+          <fieldset class="tip-section">
+            <legend>Select Tip %</legend>
             <div class="tip-percentage">
               <button>5%</button>
               <button>10%</button>
@@ -46,16 +51,22 @@
                 type="number"
                 class="custom-tip-input"
                 placeholder="Custom"
+                aria-label="Custom tip percentage"
               />
             </div>
-          </section>
+          </fieldset>
 
           <section class="people-section">
             <div class="number-of-people-container">
-              <h3>Number of People</h3>
+              <label for="people-input">Number of People</label>
               <p class="error-warning" hidden>Can't be zero</p>
             </div>
-            <input type="number" class="people-input" placeholder="0" />
+            <input
+              type="number"
+              class="people-input"
+              id="people-input"
+              placeholder="0"
+            />
           </section>
         </section>
 
@@ -82,6 +93,6 @@
           </div>
         </section>
       </div>
-    </div>
+    </main>
   </body>
 </html>

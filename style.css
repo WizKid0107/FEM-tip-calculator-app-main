@@ -61,12 +61,6 @@ body {
   height: 384px;
 }
 
-h1 {
-  font-size: 1rem;
-  color: var(--Grey-500);
-  margin-bottom: 0.5rem;
-}
-
 .bill-container {
   background-color: white;
   padding: 32px;
@@ -76,12 +70,6 @@ h1 {
   display: flex;
   justify-content: center;
   box-shadow: 0 32px 43px 0 hsl(186 38% 50% / 20%);
-}
-
-h2 {
-  color: var(--Grey-500);
-  font-size: 1rem;
-  margin-bottom: 0.5rem;
 }
 
 input {
@@ -170,12 +158,6 @@ button {
   justify-content: space-between;
 }
 
-h3 {
-  color: var(--Grey-500);
-  font-size: 1rem;
-  margin-bottom: 0.5rem;
-}
-
 .results-section {
   display: flex;
   justify-content: center;
@@ -262,6 +244,11 @@ button:hover {
 
 .custom-tip-input:hover {
   border: none;
+}
+
+.tip-section {
+  border: none;
+  min-inline-size: 0;
 }
 
 @media screen and (max-width: 984px) {
